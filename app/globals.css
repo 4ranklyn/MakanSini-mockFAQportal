@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@layer base {
+  /* Premium ultra-thin custom scrollbars */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: rgba(10, 10, 12, 0.4);
+    backdrop-filter: blur(12px);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(249, 115, 22, 0.2);
+    border-radius: 9999px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: background 0.3s ease;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(249, 115, 22, 0.5);
+  }
+
+  /* Custom styling for chat area */
+  .custom-scroll {
+    scrollbar-gutter: stable;
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(249, 115, 22, 0.15);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(249, 115, 22, 0.3);
+  }
+}
+
+.terminal-active-glow {
+  animation: pulse-glow 3s infinite ease-in-out;
+}
+

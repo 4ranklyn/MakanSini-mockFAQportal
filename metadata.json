@@ -1,0 +1,6 @@
+{
+  "name": "MakanSini Support Chatbot",
+  "description": "Customer support AI chatbot for MakanSini v2 products with precise product knowledge boundaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
